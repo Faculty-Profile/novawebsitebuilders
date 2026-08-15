@@ -1,0 +1,1317 @@
+:root {
+
+    --orange: #ff6a00;
+
+    --black: #030303;
+
+    --white: #f5f5f5;
+
+    --muted: #999;
+
+    --border:
+        rgba(255,255,255,.12);
+
+    --display:
+        "Space Grotesk",
+        sans-serif;
+
+    --body:
+        "Inter",
+        sans-serif;
+}
+
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    background:
+        var(--black);
+
+    color:
+        var(--white);
+
+    font-family:
+        var(--body);
+
+    overflow-x:
+        hidden;
+}
+
+
+a {
+
+    text-decoration: none;
+
+    color: inherit;
+}
+
+
+
+/* =====================================================
+   SPACE
+===================================================== */
+
+.space-background {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -10;
+
+    overflow: hidden;
+}
+
+
+.space-background video {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    opacity: .3;
+
+    filter:
+        brightness(.4)
+        contrast(1.2);
+}
+
+
+.space-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -9;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 20%,
+            rgba(255,106,0,.12),
+            transparent 35%
+        ),
+
+        linear-gradient(
+            to bottom,
+            rgba(0,0,0,.15),
+            rgba(0,0,0,.94)
+        );
+}
+
+
+#starCanvas {
+
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    pointer-events: none;
+
+    z-index: -7;
+}
+
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.pricing-header {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    padding:
+        22px 5vw;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    z-index: 100;
+
+    transition: .4s ease;
+}
+
+
+.pricing-header.scrolled {
+
+    background:
+        rgba(3,3,3,.8);
+
+    backdrop-filter:
+        blur(15px);
+
+    border-bottom:
+        1px solid var(--border);
+}
+
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.logo {
+
+    width: 45px;
+
+    height: 45px;
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.logo span {
+
+    color:
+        var(--orange);
+
+    font-family:
+        var(--display);
+
+    font-size: 28px;
+
+    font-weight: 800;
+
+    z-index: 3;
+}
+
+
+.logo-ring {
+
+    position: absolute;
+
+    width: 50px;
+
+    height: 18px;
+
+    border:
+        1px solid
+        var(--orange);
+
+    border-radius: 50%;
+
+    transform:
+        rotate(-25deg);
+}
+
+
+.logo i {
+
+    position: absolute;
+
+    right: -6px;
+
+    top: -3px;
+
+    color: #000;
+
+    font-style: normal;
+
+    font-size: 12px;
+
+    z-index: 5;
+}
+
+
+.brand-text {
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.brand-text strong {
+
+    font-family:
+        var(--display);
+
+    font-size: 17px;
+
+    letter-spacing: 3px;
+}
+
+
+.brand-text small {
+
+    font-size: 6px;
+
+    color: var(--muted);
+
+    letter-spacing: 2px;
+
+    margin-top: 4px;
+}
+
+
+.back-home {
+
+    padding:
+        10px 15px;
+
+    border:
+        1px solid var(--border);
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    transition: .3s ease;
+}
+
+
+.back-home:hover {
+
+    color:
+        var(--orange);
+
+    border-color:
+        var(--orange);
+}
+
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.pricing-hero {
+
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    padding:
+        150px 7vw;
+
+    overflow: hidden;
+}
+
+
+.hero-label {
+
+    color:
+        var(--orange);
+
+    font-size: 9px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 35px;
+}
+
+
+.pricing-hero h1 {
+
+    position: relative;
+
+    z-index: 2;
+
+    font-family:
+        var(--display);
+
+    font-size:
+        clamp(65px, 12vw, 170px);
+
+    line-height: .78;
+
+    letter-spacing: -8px;
+
+    max-width: 1000px;
+}
+
+
+.pricing-hero h1 span {
+
+    display: block;
+
+    color:
+        var(--orange);
+
+    margin-left: 12vw;
+}
+
+
+.pricing-hero > p {
+
+    position: relative;
+
+    z-index: 2;
+
+    color:
+        var(--muted);
+
+    max-width: 420px;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    margin-top: 50px;
+}
+
+
+/* =====================================================
+   HERO ORBIT
+===================================================== */
+
+.hero-orbit {
+
+    position: absolute;
+
+    right: 10vw;
+
+    top: 25%;
+
+    width: 450px;
+
+    height: 450px;
+
+    border:
+        1px solid
+        rgba(255,106,0,.1);
+
+    border-radius: 50%;
+
+    animation:
+        orbitSpin 25s linear infinite;
+}
+
+
+.orbit-ring {
+
+    position: absolute;
+
+    inset: 12%;
+
+    border:
+        1px solid
+        rgba(255,106,0,.13);
+
+    border-radius: 50%;
+}
+
+
+.ring-two {
+
+    inset: 30%;
+
+    border-color:
+        rgba(255,255,255,.06);
+}
+
+
+.orbit-star {
+
+    position: absolute;
+
+    top: -12px;
+
+    left: 50%;
+
+    color:
+        var(--orange);
+
+    font-size: 25px;
+
+    text-shadow:
+        0 0 25px
+        var(--orange);
+}
+
+
+
+/* =====================================================
+   PRICING SECTION
+===================================================== */
+
+.pricing-section {
+
+    padding:
+        120px 6vw 180px;
+
+    background:
+        rgba(3,3,3,.9);
+}
+
+
+.section-heading {
+
+    max-width: 1250px;
+
+    margin:
+        0 auto 70px;
+}
+
+
+.section-heading > span {
+
+    color:
+        var(--orange);
+
+    font-size: 9px;
+
+    letter-spacing: 4px;
+}
+
+
+.section-heading h2 {
+
+    font-family:
+        var(--display);
+
+    font-size:
+        clamp(45px, 7vw, 90px);
+
+    line-height: .9;
+
+    letter-spacing: -4px;
+
+    margin-top: 25px;
+}
+
+
+.section-heading strong {
+
+    display: block;
+
+    color:
+        var(--orange);
+}
+
+
+
+/* =====================================================
+   PRICING GRID
+===================================================== */
+
+.pricing-grid {
+
+    max-width: 1250px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap: 15px;
+}
+
+
+.price-card {
+
+    position: relative;
+
+    padding:
+        35px 28px;
+
+    min-height: 620px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    border:
+        1px solid
+        var(--border);
+
+    background:
+        rgba(255,255,255,.025);
+
+    backdrop-filter:
+        blur(12px);
+
+    transition:
+        transform .4s ease,
+        border-color .4s ease,
+        background .4s ease;
+}
+
+
+.price-card:hover {
+
+    transform:
+        translateY(-12px);
+
+    border-color:
+        rgba(255,106,0,.5);
+
+    background:
+        rgba(255,106,0,.035);
+}
+
+
+.price-card.featured {
+
+    border-color:
+        rgba(255,106,0,.55);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,106,0,.08),
+            rgba(255,255,255,.025)
+        );
+
+    transform:
+        translateY(-15px);
+}
+
+
+.price-card.featured:hover {
+
+    transform:
+        translateY(-25px);
+}
+
+
+.featured-tag {
+
+    position: absolute;
+
+    top: 0;
+
+    right: 25px;
+
+    background:
+        var(--orange);
+
+    color:
+        #000;
+
+    padding:
+        8px 12px;
+
+    font-size: 7px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.card-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+
+.plan-number {
+
+    color:
+        rgba(255,255,255,.2);
+
+    font-family:
+        var(--display);
+
+    font-size: 25px;
+
+    font-weight: 700;
+}
+
+
+.plan-type {
+
+    color:
+        var(--orange);
+
+    font-size: 7px;
+
+    letter-spacing: 2px;
+}
+
+
+.price-card h3 {
+
+    font-family:
+        var(--display);
+
+    font-size: 43px;
+
+    letter-spacing: -2px;
+
+    margin-top: 45px;
+}
+
+
+.plan-description {
+
+    color:
+        var(--muted);
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    min-height: 62px;
+
+    margin-top: 15px;
+}
+
+
+.price {
+
+    font-family:
+        var(--display);
+
+    font-size: 45px;
+
+    font-weight: 700;
+
+    margin-top: 35px;
+}
+
+
+.price > span:first-child {
+
+    color:
+        var(--orange);
+
+    font-size: 20px;
+
+    vertical-align: top;
+
+    margin-right: 3px;
+}
+
+
+.price .plus {
+
+    color:
+        var(--orange);
+
+    font-size: 22px;
+}
+
+
+.price-note {
+
+    color:
+        #666;
+
+    font-size: 6px;
+
+    letter-spacing: 2px;
+
+    margin-top: 5px;
+}
+
+
+.divider {
+
+    height: 1px;
+
+    background:
+        var(--border);
+
+    margin:
+        30px 0 20px;
+}
+
+
+.price-card ul {
+
+    list-style: none;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+
+.price-card li {
+
+    display: flex;
+
+    gap: 10px;
+
+    color:
+        #aaa;
+
+    font-size: 10px;
+
+    line-height: 1.4;
+}
+
+
+.price-card li span {
+
+    color:
+        var(--orange);
+}
+
+
+.choose-button {
+
+    margin-top: auto;
+
+    padding:
+        14px;
+
+    border:
+        1px solid
+        rgba(255,106,0,.4);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    color:
+        var(--orange);
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+    transition: .3s ease;
+}
+
+
+.choose-button:hover {
+
+    background:
+        var(--orange);
+
+    color:
+        #000;
+
+    border-color:
+        var(--orange);
+}
+
+
+
+/* =====================================================
+   CUSTOM NOTE
+===================================================== */
+
+.pricing-note-section {
+
+    min-height: 55vh;
+
+    padding:
+        100px 7vw;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 60px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+.small-label {
+
+    color:
+        var(--orange);
+
+    font-size: 8px;
+
+    letter-spacing: 3px;
+}
+
+
+.pricing-note-section h2 {
+
+    font-family:
+        var(--display);
+
+    font-size:
+        clamp(45px, 7vw, 90px);
+
+    line-height: .85;
+
+    letter-spacing: -4px;
+
+    margin-top: 25px;
+}
+
+
+.pricing-note-section h2 span {
+
+    display: block;
+
+    color:
+        var(--orange);
+}
+
+
+.pricing-note-section p {
+
+    color:
+        var(--muted);
+
+    font-size: 12px;
+
+    margin-top: 30px;
+}
+
+
+.note-orbit {
+
+    position: absolute;
+
+    right: 15%;
+
+    width: 400px;
+
+    height: 400px;
+
+    border:
+        1px solid
+        rgba(255,106,0,.08);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color:
+        var(--orange);
+
+    font-size: 25px;
+
+    animation:
+        orbitSpin 30s linear infinite;
+}
+
+
+.custom-button {
+
+    padding:
+        17px 25px;
+
+    background:
+        var(--orange);
+
+    color:
+        #000;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    display: flex;
+
+    gap: 25px;
+
+    position: relative;
+
+    z-index: 2;
+
+    white-space: nowrap;
+
+    transition: .3s ease;
+}
+
+
+.custom-button:hover {
+
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        0 20px 50px
+        rgba(255,106,0,.2);
+}
+
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+
+    padding:
+        35px 7vw;
+
+    border-top:
+        1px solid
+        var(--border);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    color:
+        var(--muted);
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+}
+
+
+.footer-brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.footer-logo {
+
+    width: 35px;
+
+    height: 35px;
+
+    border:
+        1px solid
+        var(--orange);
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color:
+        var(--orange);
+
+    font-family:
+        var(--display);
+
+    font-weight: 800;
+}
+
+
+.footer-brand div:last-child {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.footer-brand strong {
+
+    color:
+        white;
+
+    letter-spacing: 3px;
+}
+
+
+.footer-brand small {
+
+    font-size: 6px;
+}
+
+
+
+/* =====================================================
+   ANIMATION
+===================================================== */
+
+@keyframes orbitSpin {
+
+    from {
+        transform:
+            rotate(0deg);
+    }
+
+    to {
+        transform:
+            rotate(360deg);
+    }
+
+}
+
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media(max-width:1100px) {
+
+    .pricing-grid {
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+        max-width: 800px;
+    }
+
+
+    .price-card {
+
+        min-height: 590px;
+    }
+
+
+    .hero-orbit {
+
+        right: 2vw;
+
+        opacity: .5;
+    }
+
+}
+
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:600px) {
+
+    .pricing-header {
+
+        padding:
+            17px 5vw;
+    }
+
+
+    .brand-text small {
+
+        display: none;
+    }
+
+
+    .logo {
+
+        width: 40px;
+
+        height: 40px;
+    }
+
+
+    .logo span {
+
+        font-size: 24px;
+    }
+
+
+    .back-home {
+
+        font-size: 7px;
+
+        padding:
+            8px 10px;
+    }
+
+
+    .pricing-hero {
+
+        padding:
+            130px 6vw 100px;
+    }
+
+
+    .pricing-hero h1 {
+
+        font-size:
+            clamp(60px,18vw,100px);
+
+        letter-spacing: -5px;
+    }
+
+
+    .pricing-hero h1 span {
+
+        margin-left: 8vw;
+    }
+
+
+    .pricing-hero > p {
+
+        font-size: 12px;
+
+        margin-top: 35px;
+    }
+
+
+    .hero-orbit {
+
+        width: 300px;
+
+        height: 300px;
+
+        right: -130px;
+
+        top: 25%;
+
+        opacity: .35;
+    }
+
+
+    .pricing-section {
+
+        padding:
+            90px 6vw 120px;
+    }
+
+
+    .section-heading h2 {
+
+        font-size:
+            clamp(45px,13vw,70px);
+
+        letter-spacing: -2px;
+    }
+
+
+    .pricing-grid {
+
+        grid-template-columns:
+            1fr;
+
+        gap: 20px;
+    }
+
+
+    .price-card {
+
+        min-height: 580px;
+
+        padding:
+            30px 25px;
+    }
+
+
+    .price-card.featured {
+
+        transform:
+            none;
+    }
+
+
+    .price-card.featured:hover {
+
+        transform:
+            translateY(-8px);
+    }
+
+
+    .pricing-note-section {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding:
+            100px 6vw;
+    }
+
+
+    .pricing-note-section h2 {
+
+        font-size:
+            clamp(45px,13vw,70px);
+
+        letter-spacing: -2px;
+    }
+
+
+    .note-orbit {
+
+        width: 300px;
+
+        height: 300px;
+
+        right: -130px;
+
+        opacity: .3;
+    }
+
+
+    footer {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+
+        padding:
+            30px 6vw;
+    }
+
+}

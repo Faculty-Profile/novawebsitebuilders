@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="NOVA Website Builders — Building digital experiences from ideas."
+    >
+
+    <title>NOVA Website Builders</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     LOADING SCREEN
+====================================================== -->
+
+<div class="loader" id="loader">
+
+    <div class="loader-logo">
+
+        <div class="loader-ring"></div>
+
+        <div class="loader-n">N</div>
+
+        <div class="loader-star">✦</div>
+
+    </div>
+
+    <div class="loader-name">
+        NOVA
+    </div>
+
+    <div class="loader-sub">
+        WEBSITE BUILDERS
+    </div>
+
+    <div class="loader-line">
+        <span></span>
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     VIDEO / SPACE BACKGROUND
+====================================================== -->
+
+<div class="space-background">
+
+    <!--
+        OPTIONAL VIDEO
+
+        Put your own video here:
+
+        assets/space.mp4
+
+        If you don't have one yet,
+        the animated canvas below still works.
+    -->
+
+    <video
+        id="spaceVideo"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+    >
+        <source
+            src="assets/space.mp4"
+            type="video/mp4"
+        >
+    </video>
+
+</div>
+
+
+<!-- =====================================================
+     CANVAS SPACE
+====================================================== -->
+
+<canvas id="spaceCanvas"></canvas>
+
+<div class="nebula-layer"></div>
+
+<div class="vignette"></div>
+
+<div class="cursor-glow"></div>
+
+
+<!-- =====================================================
+     HEADER
+====================================================== -->
+
+<header class="header">
+
+    <a
+        href="index.html"
+        class="brand"
+    >
+
+        <div class="brand-logo">
+
+            <div class="brand-saturn"></div>
+
+            <div class="brand-n">
+                N
+            </div>
+
+            <div class="brand-star">
+                ✦
+            </div>
+
+        </div>
+
+        <div class="brand-name">
+
+            <strong>NOVA</strong>
+
+            <span>
+                WEBSITE BUILDERS
+            </span>
+
+        </div>
+
+    </a>
+
+
+    <button
+        class="menu-button"
+        id="menuButton"
+        aria-label="Open menu"
+    >
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+</header>
+
+
+<!-- =====================================================
+     THREE COLUMN MENU
+====================================================== -->
+
+<div
+    class="menu-overlay"
+    id="menuOverlay"
+>
+
+    <div class="menu-background-glow"></div>
+
+    <div class="menu-top">
+
+        <span>
+            NOVA / NAVIGATION
+        </span>
+
+        <button
+            id="menuClose"
+            class="menu-close"
+        >
+            CLOSE ×
+        </button>
+
+    </div>
+
+
+    <div class="menu-columns">
+
+
+        <!-- COLUMN 01 -->
+
+        <div class="menu-column">
+
+            <span class="menu-number">
+                01
+            </span>
+
+            <h3>
+                MY
+                <strong>WORK</strong>
+            </h3>
+
+            <p>
+                Explore websites and digital
+                experiences created by NOVA.
+            </p>
+
+            <a
+                href="works.html"
+                class="menu-link"
+                data-close-menu
+            >
+                EXPLORE WORK
+                <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <!-- COLUMN 02 -->
+
+        <div class="menu-column">
+
+            <span class="menu-number">
+                02
+            </span>
+
+            <h3>
+                PRICE
+                <strong>DETAILS</strong>
+            </h3>
+
+            <p>
+                Simple website packages designed
+                for different needs.
+            </p>
+
+            <a
+                href="pricing.html"
+                class="menu-link"
+                data-close-menu
+            >
+                VIEW PRICING
+                <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <!-- COLUMN 03 -->
+
+        <div class="menu-column">
+
+            <span class="menu-number">
+                03
+            </span>
+
+            <h3>
+                MY
+                <strong>PROFILE</strong>
+            </h3>
+
+            <p>
+                Meet the person building the ideas
+                behind NOVA.
+            </p>
+
+            <a
+                href="profile.html"
+                class="menu-link"
+                data-close-menu
+            >
+                VIEW PROFILE
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="menu-bottom">
+
+        <span>
+            BUILDING DIGITAL WORLDS
+        </span>
+
+        <span>
+            INDIA ✦ 2026
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     HERO
+====================================================== -->
+
+<main id="home">
+
+<section class="hero">
+
+
+    <div class="hero-content">
+
+        <div class="hero-label">
+
+            <span></span>
+
+            DIGITAL CREATION STUDIO
+
+            <span></span>
+
+        </div>
+
+
+        <h1>
+
+            WE BUILD
+
+            <span class="outline">
+                DIGITAL
+            </span>
+
+            <span class="orange">
+                WORLDS.
+            </span>
+
+        </h1>
+
+
+        <p>
+
+            Websites designed to feel less like
+            pages and more like experiences.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a
+                href="work.html"
+                class="primary-button"
+            >
+                EXPLORE MY WORK
+                <span>↘</span>
+            </a>
+
+            <a
+                href="pricing.html"
+                class="secondary-button"
+            >
+                PRICE DETAILS
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================================
+         HUGE SATURN LOGO
+    ================================================== -->
+
+    <div
+        class="nova-system"
+        id="novaSystem"
+    >
+
+        <div class="energy-glow"></div>
+
+        <div class="orbit orbit-one"></div>
+
+        <div class="orbit orbit-two"></div>
+
+        <div class="orbit orbit-three"></div>
+
+
+        <div class="saturn">
+
+            <div class="saturn-light"></div>
+
+            <div class="saturn-n">
+                N
+            </div>
+
+            <div class="saturn-ring"></div>
+
+            <div class="saturn-star">
+                ✦
+            </div>
+
+        </div>
+
+
+        <div class="orbital-particle p1"></div>
+        <div class="orbital-particle p2"></div>
+        <div class="orbital-particle p3"></div>
+        <div class="orbital-particle p4"></div>
+
+    </div>
+
+
+    <div class="hero-bottom">
+
+        <span>01</span>
+
+        <div></div>
+
+        <span>
+            ENTER THE EXPERIENCE
+        </span>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     INTRO
+====================================================== -->
+
+<section class="intro">
+
+    <div class="section-tag">
+        01 / THE IDEA
+    </div>
+
+    <div class="intro-main">
+
+        <h2>
+
+            FROM AN
+
+            <span>
+                IDEA
+            </span>
+
+            TO A
+
+            <span>
+                WORLD.
+            </span>
+
+        </h2>
+
+        <div class="intro-description">
+
+            <p>
+
+                NOVA Website Builders creates
+                websites for people, businesses,
+                communities and ideas that deserve
+                a strong digital presence.
+
+            </p>
+
+            <div class="mini-orbit">
+                ✦
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     WORK
+====================================================== -->
+
+<section
+    class="work-section"
+    id="work"
+>
+
+    <div class="section-heading">
+
+        <div>
+
+            <div class="section-tag">
+                02 / MY WORK
+            </div>
+
+            <h2>
+                SELECTED
+                <span>CREATIONS.</span>
+            </h2>
+
+        </div>
+
+        <p>
+            Four websites.
+            Four different ideas.
+            One goal — make them memorable.
+        </p>
+
+    </div>
+
+
+    <div
+        class="project-grid"
+        id="projectGrid"
+    >
+
+        <!--
+            PROJECTS ARE GENERATED
+            FROM script.js
+        -->
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     STATEMENT
+====================================================== -->
+
+<section class="statement">
+
+    <div class="statement-particle-field"></div>
+
+    <div class="statement-content">
+
+        <span class="section-tag">
+            03 / THE PHILOSOPHY
+        </span>
+
+        <h2>
+            DON'T JUST
+            <span>BUILD.</span>
+        </h2>
+
+        <h2 class="outline-text">
+            CREATE AN
+            <span>EXPERIENCE.</span>
+        </h2>
+
+        <div class="statement-star">
+            ✦
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PRICING
+====================================================== -->
+
+<section
+    class="pricing-section"
+    id="pricing"
+>
+
+    <div class="section-heading">
+
+        <div>
+
+            <div class="section-tag">
+                04 / PRICE DETAILS
+            </div>
+
+            <h2>
+                SIMPLE
+                <span>PACKAGES.</span>
+            </h2>
+
+        </div>
+
+        <p>
+            Pricing will be customized depending
+            on the project and requirements.
+        </p>
+
+    </div>
+
+
+    <div class="pricing-grid">
+
+
+        <article class="price-card">
+
+            <span class="price-number">
+                01
+            </span>
+
+            <span class="price-type">
+                STARTER
+            </span>
+
+            <h3>
+                ₹____
+            </h3>
+
+            <p>
+                For simple personal websites,
+                portfolios and landing pages.
+            </p>
+
+            <a href="#contact">
+                DETAILS ↗
+            </a>
+
+        </article>
+
+
+        <article class="price-card featured">
+
+            <span class="price-number">
+                02
+            </span>
+
+            <span class="price-type">
+                PROFESSIONAL
+            </span>
+
+            <h3>
+                ₹____
+            </h3>
+
+            <p>
+                Multi-section websites with
+                animations and custom design.
+            </p>
+
+            <a href="#contact">
+                DETAILS ↗
+            </a>
+
+        </article>
+
+
+        <article class="price-card">
+
+            <span class="price-number">
+                03
+            </span>
+
+            <span class="price-type">
+                CUSTOM
+            </span>
+
+            <h3>
+                LET'S TALK
+            </h3>
+
+            <p>
+                Larger websites, communities,
+                forums and custom experiences.
+            </p>
+
+            <a href="#contact">
+                CONTACT ↗
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PROFILE
+====================================================== -->
+
+<section
+    class="profile-section"
+    id="profile"
+>
+
+    <div class="section-tag">
+        05 / PROFILE
+    </div>
+
+
+    <div class="profile-layout">
+
+        <div class="profile-title">
+
+            <span>
+                BEHIND
+            </span>
+
+            <strong>
+                NOVA.
+            </strong>
+
+        </div>
+
+
+        <div class="profile-card">
+
+            <div class="profile-avatar">
+
+                <div class="profile-ring">
+
+                </div>
+
+                <span>
+                    R
+                </span>
+
+                <i>
+                    ✦
+                </i>
+
+            </div>
+
+
+            <div class="profile-info">
+
+                <span>
+                    FOUNDER / WEB BUILDER
+                </span>
+
+                <h3>
+                    Rushyandhan
+                </h3>
+
+                <p>
+                    A young creator building websites,
+                    experimenting with technology and
+                    turning ideas into digital experiences.
+                </p>
+
+                <a
+                    href="#contact"
+                    class="profile-link"
+                >
+                    CONTACT / WORK WITH ME
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CONTACT
+====================================================== -->
+
+<section
+    class="contact"
+    id="contact"
+>
+
+    <div class="contact-glow"></div>
+
+    <div class="contact-inner">
+
+        <div class="section-tag">
+            06 / CONTACT
+        </div>
+
+        <h2>
+
+            HAVE AN
+
+            <span>
+                IDEA?
+            </span>
+
+        </h2>
+
+        <p>
+            Let's turn it into something worth exploring.
+        </p>
+
+
+        <div class="contact-list">
+
+            <a
+                href="mailto:hello@novawebsitebuilders.com"
+            >
+
+                <small>
+                    EMAIL
+                </small>
+
+                <span>
+                    hello@novawebsitebuilders.com
+                </span>
+
+                <b>↗</b>
+
+            </a>
+
+
+            <a
+                href="https://novawebsitebuilders.com"
+                target="_blank"
+            >
+
+                <small>
+                    WEB
+                </small>
+
+                <span>
+                    novawebsitebuilders.com
+                </span>
+
+                <b>↗</b>
+
+            </a>
+
+
+            <a href="tel:+919000000000">
+
+                <small>
+                    PHONE
+                </small>
+
+                <span>
+                    +91 90000 00000
+                </span>
+
+                <b>↗</b>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer>
+
+    <div class="footer-brand">
+
+        <div class="footer-logo">
+
+            <span>N</span>
+
+            <i>✦</i>
+
+        </div>
+
+        <div>
+
+            <strong>
+                NOVA
+            </strong>
+
+            <small>
+                WEBSITE BUILDERS
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <div>
+        © 2026 NOVA WEBSITE BUILDERS
+    </div>
+
+
+    <div>
+        BUILDING FROM INDIA ✦
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
